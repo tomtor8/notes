@@ -74,3 +74,25 @@ If your macro is long or complex, trying to append keystrokes blindly by rerecor
 1. In normal mode put the register `a` contents in the buffer `"ap`
 2. Edit the register contents
 3. Yank back the contents to the register after selecting the text `"ay` or without selection `"ay$`
+
+## Enable an LSP for a file with any extension
+
+**Set the buffer’s filetype to toml (simplest)**
+
+
+```vim
+:set filetype=toml
+```
+
+If you’ve enabled the server (`vim.lsp.enable('tombi')` on Neovim 0.11+, or `require('lspconfig').tombi.setup{}`), it attaches as soon as the filetype becomes `toml`. This also gives you TOML syntax highlighting.
+
+**Make it permanent for your extension or filename**
+
+```lua
+vim.filetype.add({
+  extension = { myext = 'toml' },
+  filename  = { ['myfile'] = 'toml' },
+  pattern   = { ['.*/some/dir/.*%.conf'] = 'toml' },
+})
+```
+
