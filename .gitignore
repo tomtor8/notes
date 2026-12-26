@@ -1,0 +1,7 @@
+.obsidian/
+.trash/
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
