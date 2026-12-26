@@ -72,7 +72,7 @@ pass
 
 **Example output:**
 
-```plaintext
+```
 Password Store
 ├── email
 │   └── gmail

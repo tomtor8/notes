@@ -46,7 +46,7 @@ diff apple banana apple cherry
 
 `diff` expects file paths as arguments. It will attempt to open files named `apple`, `banana`, `apple`, and `cherry` in your current working directory and output an error:
 
-```plaintext
+```
 diff: apple: No such file or directory
 diff: banana: No such file or directory
 ```

@@ -2,7 +2,7 @@
 
 `file.txt` contains four lines of text separated by newlines and a trailing newline
 
-```text
+```
 First line
 Second line
 Third line
@@ -24,7 +24,7 @@ end <file.txt
 
 **Output:**
 
-```text
+```
 line: First line
 line: Second line
 line: Third line
@@ -42,7 +42,7 @@ echo $text
 
 **Output:**
 
-```text
+```
 First line Second line Third line
 ```
 
@@ -55,7 +55,7 @@ echo $text
 
 **Output:** The last trailing newlines is trimmed automatically.
 
-```text
+```
 First line
 Second line
 Third line
@@ -72,7 +72,7 @@ echo $text Another text
 
 **Output:**
 
-```text
+```
 First line
 Second line
 Third line Another text
@@ -87,7 +87,7 @@ echo $text Another text
 
 **Output:**
 
-```text
+```
 First line
 Second line
 Third line
@@ -106,7 +106,7 @@ set text {/usr,/var,/log,}/bin
 echo $text
 ```
 
-```text
+```
 /usr/bin /var/bin /log/bin /bin
 ```
 
@@ -117,7 +117,7 @@ set text {/usr,/var,/log}/bin
 echo $text
 ```
 
-```text
+```
 /usr/bin /var/bin /log/bin
 ```
 
@@ -153,7 +153,7 @@ echo There are $countofmp3s mp3 files, $countofm4as m4a files, total is $totalau
 
 **Output:**
 
-```text
+```
 There are 1 mp3 files, 27 m4a files, total is 28
 ```
 

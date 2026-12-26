@@ -20,7 +20,7 @@ set pointer "target"
 
 Here is how Fish evaluates `$$pointer`:
 
-```plaintext
+```
 $$pointer ──► Step 1: Evaluate inner variable ($pointer) ──► "target"
           ──► Step 2: Evaluate outer variable ($target)  ──► "hello world"
 ```

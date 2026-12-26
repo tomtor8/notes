@@ -122,7 +122,7 @@ Here is a detailed, step-by-step breakdown of how class creation and prototype i
 
 When invoking `dog:speak()` on a subclass instance:
 
-```plaintext
+```
 [dog Instance Table] ---> Key "speak" missing?
  |
  v (via Metatable -> `__index`)

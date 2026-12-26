@@ -27,7 +27,7 @@ end >testoutput.txt
 
 The contents of the `testoutput.txt`:
 
-```text
+```
 $ cat testoutput.txt
 First line that goes to testoutput.txt
 Second line that goes to testoutput.txt
@@ -35,6 +35,6 @@ Second line that goes to testoutput.txt
 
 The contents of the `errorfile.txt`:
 
-```text
+```
 This line goes to errorfile.txt.
 ```

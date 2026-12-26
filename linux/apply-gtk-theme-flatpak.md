@@ -14,7 +14,7 @@ this command creates a file `/var/lib/flatpak/overrides/org.nickvision.tubeconve
 
 **Contents of the file**
 
-```text
+```
 [Context]
 filesystems=xdg-config/gtk-4.0:ro;
 ```

@@ -41,7 +41,7 @@ print(coroutine.status(co)) -- "dead"
 
 ### Step-by-step Output explanation
 
-```plaintext
+```
 suspended
 Step 1: Started
 Paused after step 1
@@ -123,7 +123,7 @@ print(string.format("[Main] Received from return: ok = %s, product = %s, status 
 
 **Output**
 
-```plaintext
+```
 --- 1st Resume ---
 [Coroutine] Initial args received: a = 10, b = 20
 [Main] Received from yield: ok = true, sum = 30, msg = 'ready for next input'
@@ -197,7 +197,7 @@ print(result) -- "Done: Scripting"
 
 **Output of both examples:**
 
-```plaintext
+```
 Hello Lua User
 true    Ready
 true    Done: Scripting
@@ -281,7 +281,7 @@ print("--- Script continues running smoothly ---")
 
 **Output**
 
-```plaintext
+```
 Step 1: Received    10  20
 [Main] Success: Step 1 complete
 --- Resuming Coroutine ---
@@ -452,7 +452,7 @@ Scheduler.run()
 
 Notice how Worker B ticks multiple times in between Worker A's steps, operating non-blockingly within the single-threaded process:
 
-```plaintext
+```
 [05:38:45] Worker A - Step 1
   [05:38:45] Worker B - Tick 1
   [05:38:45] Worker B - Tick 2

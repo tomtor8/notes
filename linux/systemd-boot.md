@@ -39,7 +39,7 @@ options root=UUID=9ffc2881-f4b8-4cf1-9fa3-a3e65f7dd088 rootflags=subvol=@ rw
 
 Here we are using the snapshot 12 (`sudo snapper list`). On emergency boot select this entry and boot in. Then you'll need to `snapper rollback`.
 
-```text
+```
 title   Arch Linux (Snapshot 12 - Recovery)
 linux   /vmlinuz-linux
 initrd  /intel-ucode.img

@@ -49,7 +49,7 @@ local config = read_file_or_default("missing.txt", "default_setting = true")
 
 Reads numbers one by one.
 
-```plaintext
+```
 1 2
 3
 4

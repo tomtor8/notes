@@ -4,7 +4,7 @@
 
 My custom fstab config on Arch Linux, Nuc with customized external SSD formatted as exfat. The SSD is freely accessible by anyone. If you wish, soft link the SSD to your home directory if you wish.
 
-```text
+```
 # Static information about the filesystems.
 # See fstab(5) for details.
 

@@ -17,7 +17,7 @@ In `io.lines(...)`, any format parameters are passed directly to `file:read(...)
 
 Suppose `text.txt` contains numbers separated by arbitrary spaces or newlines:
 
-```plaintext
+```
 10   20.5
 30
 40
@@ -42,7 +42,7 @@ _Note: If the file contains non-numeric text, `io.lines` will return `nil` upon 
 
 Iterate through each line of a file without the newlines. The opening and closing of the file is automatic.
 
-```plaintext
+```
 First line
 Second line
 Third line
@@ -56,7 +56,7 @@ end
 
 **Output:**
 
-```plaintext
+```
 First line
 Second line
 Third line
@@ -74,7 +74,7 @@ end
 
 **Output:**
 
-```plaintext
+```
 First line
 Second line
 Third line

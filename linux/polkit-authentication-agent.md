@@ -43,7 +43,7 @@ journalctl -u polkit.service -e --no-pager
 
 Look for a log line confirming registration when the agent starts up:
 
-```text
+```
 Registered Authentication Agent for unix-process:... (system bus name ...)
 ```
 

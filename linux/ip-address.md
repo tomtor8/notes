@@ -22,7 +22,7 @@ curl ifconfig.me
 
 **Output:**
 
-```text
+```
 203.0.113.45
 ```
 
@@ -49,7 +49,7 @@ ip addr show
 
 **Output:**
 
-```text
+```
 2: eth0: <BROADCAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP qlen 1000
 link/ether 00:1a:2b:3c:4d:5e brd ff:ff:ff:ff:ff:ff
 inet 192.168.1.10/24 brd 192.168.1.255 scope global dynamic eth0

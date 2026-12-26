@@ -29,6 +29,6 @@ setfont ter-132b
 Edit the `/etc/vsconsole.conf` file.  
 Add the following line to the config:
 
-```text
+```
 FONT=ter-132n
 ```

@@ -78,7 +78,7 @@ The following command makes lowercase all files beginning with BL
 
 `f2 -r '{.lw}' BL*`
 
-```text
+```
 _——————————_—————————_————————_
 | ORIGINAL | RENAMED | STATUS |
 _——————————_—————————_————————_
@@ -122,7 +122,7 @@ The following command finds filenames NOT beginning with digit and prepends doub
 f2 -f '^(\D.*)' -r '{4%02d}-$1' -e
 ```
 
-```text
+```
 \*—————————————————\*————————————————————\*————————\*
 |    ORIGINAL     |      RENAMED       | STATUS |
 \*—————————————————\*————————————————————\*————————\*
